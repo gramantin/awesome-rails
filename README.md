@@ -232,6 +232,7 @@
 - [Containerizing Ruby on Rails Applications](https://technology.doximity.com/articles/containerizing-ruby-on-rails-applications)
 - [Behind The Scenes: Rails UJS](https://www.ombulabs.com/blog/learning/javascript/behind-the-scenes-rails-ujs.html)
 - [Implement SSR with React + Rails](https://github.com/shakacode/react_on_rails_demo_ssr_hmr)
+- [Add CAPTCHA token verification to a Rails form](https://docs.trustcomponent.com/captcha/frameworks/rails/)
 
 [Back to top][link_toc]
 
