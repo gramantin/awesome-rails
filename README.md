@@ -90,6 +90,7 @@
 - [rails jobs on remoteok.com](https://remoteok.com/remote-ruby-jobs)
 - [rails jobs on weworkremotely.com](https://weworkremotely.com/remote-ruby-on-rails-jobs)
 - [rails jobs on Startup Jobs](https://startup.jobs/ruby-jobs)
+- [rails jobs on jobseveryhour.com](https://jobseveryhour.com/roles/ruby-developer/)
 
 > Tip: You can find list of remote job boards including Rails jobs on [awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job#job-boards)
 
