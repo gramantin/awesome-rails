@@ -78,6 +78,7 @@
 - [Learn Ruby on Rails (thoughtbot)](https://thoughtbot.com/upcase/rails)
 - [Ruby on Windows Guides](http://rubyonwindowsguides.github.io)
 - [RailsNotes Blog](https://railsnotes.xyz) — The Ruby on Rails guides you wished you had!
+- [Rails Support Dates](https://versiondude.net/support/rails) - Which Rails versions still get security fixes, with end-of-life dates and the latest patch release.
 
 [Back to top][link_toc]
 
