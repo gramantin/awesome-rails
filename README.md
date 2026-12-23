@@ -313,6 +313,7 @@
 - [loomio](https://github.com/loomio/loomio) - A collaborative decision-making app (using Rails 6.1). - [:earth_africa:](https://www.loomio.com/)
 - [mastodon](https://github.com/mastodon/mastodon) - A microblogging app (using Rails 6.1). - [:earth_africa:](https://mastodon.social/about)
 - [maybe](https://github.com/maybe-finance/maybe) - The personal finance app for everyone (using Rails 7.2.2).
+- [monitormamdani](https://github.com/NicolasMauro/monitormamdani) - A tracker for a mayor's campaign promises, with dated evidence and sources (using Rails 8.1). - [:earth_africa:](https://monitormamdani.com)
 - [multiwoven](https://github.com/Multiwoven/multiwoven)- The open-source reverse ETL, data activation platform for modern data teams. (using Rails 7.1.1) - [🌍](https://www.multiwoven.com/)
 - [obl.ong](https://github.com/obl-ong/admin) - A multi-tenant subdomain control panel (using Rails 7.1)
 - [obtvse2](https://github.com/natew/obtvse2) - A blogging app (using Rails 4.0).
