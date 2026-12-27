@@ -4,6 +4,8 @@
 
 ![awesome-rails](./.github/assets/awesome-rails.png)
 
+> Tip: You can search, filter and sort the GitHub repositories in this list on [Browse Awesome](https://browseawesome.com/lists/awesome-rails/).
+
 ## Table of Contents
 
 - [Resources](#resources)
