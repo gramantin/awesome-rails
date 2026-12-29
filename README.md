@@ -445,6 +445,7 @@
 - [lockbox](https://github.com/ankane/lockbox) - A gem to deal with encryption. [:red_circle:](https://rubygems.org/gems/lockbox)
 - [logbrew-sdk](https://github.com/LogBrewCo/sdk/tree/main/ruby/logbrew-ruby) - A gem to capture Rails errors, request traces, and ActiveJob failures and send them to LogBrew. [:red_circle:](https://rubygems.org/gems/logbrew-sdk)
 - [lograge](https://github.com/roidrage/lograge) - A gem to customize logger in Rails apps. [:red_circle:](https://rubygems.org/gems/lograge)
+- [lomen-rails](https://github.com/MrBananKaka123/lomen-rails) - A gem to add the cookie-free Lomen Analytics script to a Rails layout with a helper. Needs a Lomen account.
 - [mailkick](https://github.com/ankane/mailkick) - A tool to handle mail unsubscriptions. [:red_circle:](https://rubygems.org/gems/mailkick)
 - [mailtrap](https://github.com/mailtrap/mailtrap-ruby) - A gem to send transactional and bulk email through Mailtrap, with an ActionMailer delivery method. [:red_circle:](https://rubygems.org/gems/mailtrap)
 - [marginalia](https://github.com/basecamp/marginalia) - A gem to attach comments to ActiveRecord's SQL queries. [:red_circle:](https://rubygems.org/gems/marginalia)
